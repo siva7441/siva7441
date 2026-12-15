@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#8a6d2b"/><stop offset=".5" stop-color="#ffe7a3"/><stop offset="1" stop-color="#c9ced6"/></linearGradient>
+<pattern id="d" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern></defs>
+<style>@keyframes r{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}@keyframes m{to{stroke-dashoffset:-1000}}
+.r{opacity:0;animation:r 9s infinite}.b{animation:m 8s linear infinite}
+@media (prefers-reduced-motion:reduce){.r,.b{animation:none}.f{opacity:1}}</style>
+<rect width="440" height="190" rx="18" fill="#08080a"/><rect width="440" height="190" rx="18" fill="url(#d)"/>
+<rect class="b" x="1" y="1" width="438" height="188" rx="17" fill="none" stroke="url(#g)" stroke-width="2" pathLength="1000" stroke-dasharray="380 120"/>
+<text x="28" y="52" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="url(#g)" >JARVIS</text><text x="28" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#c9ced6" >My assistant project.</text><text x="28" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#c9ced6" >Open the repository to explore.</text><text x="28" y="162" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#e3bd63">Repository</text></svg>
