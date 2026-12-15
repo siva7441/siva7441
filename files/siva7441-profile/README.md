@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="SIVA . G, AI and Data Science student at Ramco Institute of Technology">
+*<img src="assets/header.svg" width="100%" alt="SIVA . G, AI and Data Science student at Ramco Institute of Technology">
 
 <img src="assets/skills.svg" width="100%" alt="Skills: C, C++, Java, Python, HTML, CSS, JavaScript, machine learning">
 
@@ -16,3 +16,4 @@
 ### My contributions
 
 <img src="https://raw.githubusercontent.com/siva7441/siva7441/output/snake.svg" width="100%" alt="Snake animation over my contribution graph">
+*
